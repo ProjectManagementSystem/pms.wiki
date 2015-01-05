@@ -1,7 +1,7 @@
 ==Project Management System(PMS)==
 ----
 ===Introduction to PMS===
-Project Management System created by Middle East Technical University Northern Cyprus Campus IEEE Student Branch (a.k.a. METU NCC IEEE SB), to handle organisation management process with the new approach. 
+Project Management System created by Middle East Technical University Northern Cyprus Campus IEEE Student Branch (a.k.a. [[METU NCC IEEE STUDENT BRANCH||]]), to handle organisation management process with the new approach. 
 Controlling projects and/or organisations with some easy methods such as Creating organisations, organizing them to be more controllable than today's solutions, and providing reliable, understandable and detailed information about their organizations. 
 
 Project has its own core developer teams however any contribution to our project from git developers is welcome.
